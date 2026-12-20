@@ -11,5 +11,5 @@ const theme = useThemeStore();
     :aria-label="theme.theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme'"
     :title="theme.theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme'"
     @click="theme.toggleTheme"
-  >☀️</button>
+  >{{ theme.theme === 'light' ? '☀️' : '🌙' }}</button>
 </template>
